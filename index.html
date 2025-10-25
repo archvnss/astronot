@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Foto Buku</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding-top: 30px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+        .gallery-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .gallery-item .caption {
+            padding: 15px;
+            text-align: center;
+            background-color: #f9f9f9;
+            font-size: 16px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Galeri Foto Buku</h1>
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="img/buku.jpg" alt="">
+            <div class="caption">Buku 1</div>
+        </div>
+        <div class="gallery-item">
+          <img src="img/mango.webp" alt="">
+            <div class="caption">Buku 2</div>
+        </div>
+        <div class="gallery-item">
+           <img src="img/kubu.png" alt="">
+            <div class="caption">Buku 3</div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/bukuak.png" alt="Buku 4">
+            <div class="caption">Buku 4</div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/mango.webp" alt="Buku 5">
+            <div class="caption">Buku 5</div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/kubu.png" alt="Buku 6">
+            <div class="caption">Buku 6</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+0
